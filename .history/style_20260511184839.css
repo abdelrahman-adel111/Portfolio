@@ -1,0 +1,194 @@
+@font-face {
+    font-family: 'Oswald';
+    src: url('./Fonts/Oswald/Oswald-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Work Sans';
+    src: url('./Fonts/Work_Sans/WorkSans-Italic-VariableFont_wght.ttf') format('truetype');
+}
+*{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    height: 350vh;
+}
+header {
+    display: flex;
+    background-color: #56568b45;
+    position: fixed;
+    width: 100%;
+    height: 5%;
+    z-index: 50;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 50px 24px 100px;
+}
+.logo{
+    font-family: "Work Sans";
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 2em;
+    text-shadow: 0 0 20px rgb(255, 255, 255);
+    text-transform: uppercase;
+    transition: all .3s linear;
+}
+.logo:hover{
+    background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(70, 230, 255, 0.4));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+}
+.navigation a{
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 600;
+    flex-direction: row;
+    padding-left: 30px;
+    transition: .2s;
+}
+.navigation a:hover{
+    color: #00fbff;
+    text-shadow: 0 0 15px rgb(250, 255, 255);
+}
+section{
+    padding: 100px 90px;
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    /* background: url(./sources/back2.jpg) no-repeat;
+    background-position: center;
+    background-attachment: fixed; */
+}
+.main video{
+    position: absolute;
+    z-index: -1;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-size: cover;
+    /* min-height: 100%; */
+}
+.main h2{
+    color: white;
+    font-size: 1.5em;
+    font-weight: 500;
+}
+.main span{
+    display: inline-block;
+    margin: 50px 0px 25px 0px;
+    font-size: 3em;
+    font-weight: 600;
+    background: linear-gradient(to right, rgb(255, 255, 255), rgba(135, 239, 255));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.main img{
+    width: 325px;
+    margin-left: 54px;
+    border-radius: 50px;
+    border: 2.5px solid #d7dde384;
+    box-shadow: 0 0 50px #d7dde3;
+}
+.main img:active{
+    transform: scale(.95);
+    transition: .1s;
+}
+/* 1. بنعرف الحركة وبنسميها colorShift */
+@keyframes colorShift {
+  0% {
+    box-shadow: 0 0 50px rgba(215, 221, 227, 0.7); /* لونك الأصلي */
+  }
+  20% {
+    box-shadow: 0 0 50px rgba(255, 105, 180, 0.8); /* وردي */
+  }
+  40% {
+    box-shadow: 0 0 50px rgba(100, 255, 218, 0.8); /* فيروزي */
+  }
+  60% {
+    box-shadow: 0 0 50px rgba(255, 165, 0, 0.8); /* برتقالي */
+  }
+  80% {
+    box-shadow: 0 0 50px rgba(138, 43, 226, 0.8); /* بنفسجي */
+  }
+  100% {
+    box-shadow: 0 0 50px rgba(215, 221, 227, 0.7); /* بيرجع للونه الأصلي عشان الحركة تكون ناعمة */
+  }
+}
+@keyframes colorShift {
+  0% {
+    box-shadow: 0 0 50px rgba(215, 221, 227, 0.7); /* لونك الأصلي */
+  }
+  25% {
+    box-shadow: 0 0 50px rgba(255, 105, 180, 0.8); /* وردي */
+  }
+  50% {
+    box-shadow: 0 0 50px rgba(100, 255, 218, 0.8); /* فيروزي */
+  }
+  75% {
+    box-shadow: 0 0 50px rgba(255, 165, 0, 0.8); /* برتقالي */
+  }
+  100% {
+    box-shadow: 0 0 50px rgba(138, 43, 226, 0.8); /* بنفسجي */
+  }
+  100% {
+    box-shadow: 0 0 50px rgba(215, 221, 227, 0.7); /* بيرجع للونه الأصلي عشان الحركة تكون ناعمة */
+  }
+}
+/* 2. بنطبق الحركة على الصورة */
+.main img {
+  width: 325px;
+  margin-left: 54px;
+  border-radius: 50px;
+  border: 2.5px solid #d7dde384;
+  /* بنشيل الـ box-shadow الثابت */
+  
+  /* هنا بننادي على الحركة */
+  animation-name: colorShift; /* اسم الحركة */
+  animation-duration: 5s;     /* الحركة تاخد 5 ثواني عشان تخلص لفة كاملة */
+  animation-iteration-count: infinite; /* تفضل شغالة للأبد */
+  animation-timing-function: linear;  /* التغيير يكون ناعم ومستمر */
+}
+.main h3{
+    color: white;
+    font-size: 1.7em;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.7), rgba(70, 230, 255, 0.5));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.main .main-button{
+    color: white;
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: .75em 2em;
+    margin: 0em 0em 1em 1em;
+    border-radius: 20px;
+    display: inline-block;
+    text-decoration: none;
+    background-color: rgb(30, 68, 255);
+    transition-duration: .4s;
+}
+.main .main-button:hover{
+    background-color: rgb(20, 40, 255);
+    box-shadow: 0 0 90px blue;
+    transform: scale(.9)
+}
+.social-icons{
+    margin: 0.5em 0em 0em 2em;
+}
+.social-icons a{
+    color: white;
+    font-size: 1.7em;
+    margin: 0em 0em 0em .5em;
+}

@@ -1,0 +1,253 @@
+@font-face {
+    font-family: 'Oswald';
+    src: url('./Fonts/Oswald/Oswald-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Work Sans';
+    src: url('./Fonts/Work_Sans/WorkSans-Italic-VariableFont_wght.ttf') format('truetype');
+}
+*{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    height: 350vh;
+}
+header {
+    display: flex;
+    background-color: #56568b50;
+    position: fixed;
+    width: 100%;
+    height: 5%;
+    z-index: 50;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 50px 24px 100px;
+}
+.logo{
+    font-family: "Work Sans";
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 2em;
+    text-shadow: 0 0 20px rgb(255, 255, 255);
+    text-transform: uppercase;
+    transition: all .3s ease-in-out;
+}
+.logo:hover{
+    background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(70, 230, 255, 0.4));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+}
+.navigation a{
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 600;
+    flex-direction: row;
+    padding-left: 30px;
+    transition: .2s ease-in-out;
+    position: relative;
+}
+.navigation a:hover{
+    color: #00fbffce;
+    text-shadow: 0 0 15px rgba(250, 255, 255, 0.882);
+}
+.navigation a:hover::after{
+    content: "";
+    position: absolute;
+    width: 85px;
+    height: 5px;
+    background-color: #1f82e69e;
+    left: 25px;
+    bottom: -15px;
+}
+.navigation a:hover::before{
+    content: "";
+    position: absolute;
+    width: 85px;
+    height: 5px;
+    left: 25px;
+    bottom: -15px;
+}
+section{
+    padding: 100px 90px;
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    /* background: url(./sources/back2.jpg) no-repeat;
+    background-position: center;
+    background-attachment: fixed; */
+}
+.main video{
+    position: absolute;
+    z-index: -1;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-size: cover;
+    position: fixed;
+    /* min-height: 100%; */
+}
+.main h2{
+    color: white;
+    font-size: 1.5em;
+    font-weight: 500;
+    text-shadow: 0 1px 1px white;
+}
+.main span{
+    display: inline-block;
+    margin: 50px 0px 25px 0px;
+    font-size: 3em;
+    font-weight: 600;
+    text-shadow: 0 1px 1px whitesmoke;
+    background: linear-gradient(to right, rgb(255, 255, 255), rgb(118, 237, 255));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+@keyframes colorShift1 {
+  0% {
+    box-shadow: 0 0 300px rgba(68, 111, 156, 0.5); /* لونك الأصلي */
+  }
+  25% {
+    box-shadow: 0 0 300px rgba(83, 255, 252, 0.6); /* وردي */
+  }
+  50% {
+    box-shadow: 0 0 300px rgba(0, 255, 195, 0.6); /* فيروزي */
+  }
+  75% {
+    box-shadow: 0 0 300px rgba(96, 200, 75, 0.6); /* برتقالي */
+  }
+  100% {
+    box-shadow: 0 0 300px rgba(61, 107, 157, 0.5); /* بنفسجي */
+  }
+}
+.main img {
+  width: 325px;
+  margin-left: 54px;
+  border-radius: 90px;
+  border: 2.5px solid #2c8be967;
+
+  animation-name: colorShift1; /* اسم الحركة */
+  animation-duration: 5s;     /* الحركة تاخد 5 ثواني عشان تخلص لفة كاملة */
+  animation-iteration-count: infinite; /* تفضل شغالة للأبد */
+  animation-timing-function: linear;  /* التغيير يكون ناعم ومستمر */
+}
+.main img:active{
+    transform: scale(.95);
+    transition: .1s;
+}
+.main h3{
+    color: white;
+    font-size: 1.7em;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.7), rgba(70, 230, 255, 0.6));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.main .main-button{
+    color: white;
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: .75em 2em;
+    margin: 0em 0em 1em 1em;
+    border-radius: 20px;
+    display: inline-block;
+    text-decoration: none;
+    background-color: rgb(30, 68, 255);
+    transition-duration: .4s;
+}
+.main .main-button:hover{
+    background-color: rgb(20, 40, 255);
+    box-shadow: 0 0 90px blue;
+    transform: scale(.9)
+}
+.social-icons{
+    margin: 0.5em 0em 0em 1.5em;
+}
+.social-icons a{
+    color: white;
+    font-size: 2em;
+    margin: 0em 0em 0em .5em;
+}
+/*------------------ ------------------*/
+.cards{
+    margin-top: 5px;
+    background-color: white;
+    background-size: cover;
+    /* height: 100vh; */
+}
+.title{
+    display: flex;
+    justify-content: center;
+    color: #2c8be9;
+    font-size: 2.2em;
+    font-weight: 900;
+    margin-bottom: 1.5em;
+}
+.content{
+    /* padding: 0 1em; */
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+}
+.card{
+    background-color: rgba(251, 253, 255);
+    width: 21em;
+    margin: 1.5em;
+    border: 2px solid #2cade9b7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 9px #00fbff92;
+    border-radius: 25px;
+    padding: 25px;
+    gap: 30px;
+    text-align: center;
+    transition: all .2s ease-in-out;
+}
+@keyframes colorShift2 {
+  0% {
+    box-shadow: 0 0 45px rgba(73, 132, 196, 0.5); /* لونك الأصلي */
+  }
+  25% {
+    box-shadow: 0 0 45px rgba(83, 255, 252, 0.4); /* وردي */
+  }
+  50% {
+    box-shadow: 0 0 45px rgba(0, 255, 195, 0.4); /* فيروزي */
+  }
+  75% {
+    box-shadow: 0 0 45px rgba(96, 200, 75, 0.4); /* برتقالي */
+  }
+  100% {
+    box-shadow: 0 0 45px rgba(35, 121, 212, 0.5); /* بنفسجي */
+  }
+}
+.card:hover{
+    border: 2.5px solid #2c8be967;
+    animation-name: colorShift2; /* اسم الحركة */
+    animation-duration: 5s;     /* الحركة تاخد 5 ثواني عشان تخلص لفة كاملة */
+    animation-iteration-count: infinite; /* تفضل شغالة للأبد */
+    animation-timing-function: linear;  /* التغيير يكون ناعم ومستمر */
+    transform: scale(1.1);
+}
+.card .icon{
+    font-size: 3.5em;
+    color: #2c8be9;
+}
+.card .info h3{
+    color: #2c8be9;
+    margin-bottom: 1em;
+}

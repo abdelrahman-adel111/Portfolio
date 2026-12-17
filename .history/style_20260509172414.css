@@ -1,0 +1,13 @@
+*{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    height: 350;
+}
+header {
+    display: flex;
+    background-color: rgba(230, 250, 255, .9);
+    position: fixed;
+}
